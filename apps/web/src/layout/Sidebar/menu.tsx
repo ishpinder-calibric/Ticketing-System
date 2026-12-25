@@ -7,14 +7,17 @@ export const MenuList: sidebarMenuType[] = [
     Items: [
       
       {
-        title: "Sample Page",
+        title: "Dashbored",
         icon: "sample-page",
         id: 28,
         type: "sub",
         pathSlice: "general",
         active: false,
         children: [
-          { path: "/sample-page", title: "Sample Page", type: "link" },
+          { path: "/sample-page", title: "dashboard", type: "link" },
+          { path: "/sample-page", title: "dashboard", type: "link" },
+          { path: "/sample-page", title: "dashboard", type: "link" },
+          { path: "/sample-page", title: "dashboard", type: "link" },
         ],
       },
       {
